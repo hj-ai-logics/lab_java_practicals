@@ -1,4 +1,4 @@
-public class Grade {
+public class Java_Exercise_07_Grade {
     public static void main(String[] args) {
         int marks = 85;
 
