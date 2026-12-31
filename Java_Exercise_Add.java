@@ -1,4 +1,4 @@
-public class B Add
+public class Java_Exercise_Add
     {
     public static void main(String[] args) {
         int a = 10;
