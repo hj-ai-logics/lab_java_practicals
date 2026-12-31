@@ -1,4 +1,4 @@
-public class Java_Exercise_HelloWorld {
+public class Java_Exercise_01_HelloWorld {
     public static void main(String[] args) {
         System.out.println("Hello, World!");
     }
