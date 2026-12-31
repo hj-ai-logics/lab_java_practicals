@@ -1,4 +1,4 @@
-public class D Memorysize_byte
+public class Java_Exercise_04_Memorysize_byte
  {
     public static void main (String[] args){
         int val = Integer.SIZE;
